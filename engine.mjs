@@ -76,3 +76,4 @@ export class Table {
     const seated = this.order(this.button).filter(index => this.players[index].chips > 0);
     const headsUp = seated.length === 2;
     const small = headsUp ? this.button : seated[0];
+    const big = seated[headsUp ? 0 : 1];
