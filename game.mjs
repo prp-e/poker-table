@@ -60,3 +60,4 @@ function render() {
   get('made-hand').hidden = !hand;
   if (hand) {
     setText('made-hand-name', `Your best five · ${hand.name}`);
+    get('best-cards').innerHTML = hand.cards.map(card).join('');
