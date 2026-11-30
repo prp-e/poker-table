@@ -29,3 +29,4 @@ function renderSeat(player, index) {
   </article>`;
 }
 function setText(id, value) {
+  const element = get(id);
