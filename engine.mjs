@@ -3,3 +3,4 @@ export const suits = 'CDHS';
 export const deck = [...ranks].flatMap(rank => [...suits].map(suit => rank + suit));
 export const handNames = ['High card', 'One pair', 'Two pair', 'Three of a kind', 'Straight', 'Flush', 'Full house', 'Four of a kind', 'Straight flush'];
 export const streets = ['Preflop', 'Flop', 'Turn', 'River'];
+export function compare(a, b) {
