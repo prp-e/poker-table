@@ -64,3 +64,4 @@ export function setupLesson() {
   let index = 0;
   let replay = false;
   function render(focus) {
+    const step = steps[index];
