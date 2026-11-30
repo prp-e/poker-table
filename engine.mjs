@@ -43,3 +43,4 @@ export function bestHand(cards) {
   return best;
 }
 export class Table {
+  players = ['You', 'Avery', 'Jordan', 'Morgan'].map(name => ({name, chips: 400, cards: [], status: 'Ready', net: 0}));
