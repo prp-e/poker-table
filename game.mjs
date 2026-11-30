@@ -24,3 +24,4 @@ function renderSeat(player, index) {
   const winner = Boolean(table.phase === 'result' && table.awards.has(player));
   return `<article class="seat" data-turn="${table.actor === index}" data-folded="${Boolean(player.folded)}" data-winner="${winner}" aria-label="${player.name}">
     <div class="pocket">${cards}</div>
+    <div class="seat-info"><strong>${player.name}</strong>${button}<span class="balance">${player.chips} chips</span></div>
