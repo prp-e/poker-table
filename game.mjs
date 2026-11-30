@@ -41,3 +41,4 @@ function setActions(actions) {
   if (focused || document.activeElement === get('status')) (container.querySelector('.primary') || get('status')).focus();
 }
 function render() {
+  const playing = table.phase === 'playing';
