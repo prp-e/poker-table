@@ -49,3 +49,4 @@ const cardNames = {A: 'Ace', K: 'King'};
 const suits = {C: 'clubs', D: 'diamonds', H: 'hearts', S: 'spades'};
 function example(cards, label) {
   const images = cards.map(code => `<img class="card" src="./cards/${code}.svg" alt="${cardNames[code[0]] || code[0]} of ${suits[code[1]]}">`).join('');
+  return `<p>${label}</p><div class="pocket">${images}</div>`;
