@@ -47,3 +47,4 @@ function render() {
   const hand = player.cards.length && !player.folded ? bestHand([...player.cards, ...table.board]) : null;
   get('opponents').innerHTML = table.players.slice(1).map((other, index) => renderSeat(other, index + 1)).join('');
   get('human').innerHTML = renderSeat(player, 0);
+  get('board').innerHTML = Array.from({length: 5}, (_, index) => card(table.board[index])).join('');
