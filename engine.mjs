@@ -169,3 +169,4 @@ export class Table {
       const contributors = this.players.filter(player => player.total >= level);
       const amount = (level - previous) * contributors.length;
       previous = level;
+      const eligible = this.order(this.button).map(index => this.players[index]).filter(player => contributors.includes(player) && !player.folded);
