@@ -10,3 +10,4 @@ const tips = [
 ];
 let table = new Table();
 let timer;
+function card(code) {
