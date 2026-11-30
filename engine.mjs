@@ -112,3 +112,4 @@ export class Table {
     this.pending.delete(index);
     if (action === 'fold') {
       player.folded = true;
+      player.status = 'Folded';
