@@ -84,3 +84,4 @@ export class Table {
     this.raises = 0;
     this.pending = new Set(seated);
     for (const [index, amount, name] of [[small, 10, 'small blind'], [big, 20, 'big blind']]) {
+      const paid = this.pay(this.players[index], amount);
