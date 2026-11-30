@@ -9,3 +9,4 @@ const tips = [
   'The river completes the board. Use the best five cards available, even if they all come from the board.'
 ];
 let table = new Table();
+let timer;
