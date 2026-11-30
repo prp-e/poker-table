@@ -174,3 +174,4 @@ export class Table {
       const winners = contributors.length === 1 || !eligible.length ? contributors : eligible.filter(player => !this.showdown || compare(player.hand.score, best.hand.score) === 0);
       winners.forEach((player, index) => {
         const share = Math.floor(amount / winners.length) + Number(index < amount % winners.length);
+        player.chips += share;
