@@ -89,3 +89,4 @@ dialog ol { padding-left: 1.6rem; }
   .sidebar { grid-template-columns: minmax(0, 1fr); }
   .balance { flex-basis: 100%; }
   .actions > * { flex-basis: 100%; }
+  .buttons button { flex: 1 1 auto; }
