@@ -58,3 +58,4 @@ function render() {
   }));
   get('reset').disabled = playing;
   get('made-hand').hidden = !hand;
+  if (hand) {
