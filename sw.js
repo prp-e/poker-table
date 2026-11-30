@@ -4,3 +4,4 @@ const cards = [...'234567890JQKA'].flatMap(rank => [...'CDHS'].map(suit => `./ca
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll([...shell, ...cards])));
 });
+self.addEventListener('activate', event => {
