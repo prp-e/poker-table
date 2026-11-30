@@ -33,3 +33,4 @@ const steps = [
     question: 'An opponent bets 20 on the flop. You owe 20 and want to stay in without increasing the bet. What do you do?',
     choices: ['Check', 'Call 20', 'Raise to 40', 'Fold'],
     correct: 1,
+    feedback: ['Checking is available when you owe zero chips. Try again.', 'Correct. Calling 20 matches the bet and keeps you in the hand.', 'Raising increases the bet. Try again.', 'Folding gives up your hand. Try again.']
