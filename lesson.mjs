@@ -62,3 +62,4 @@ export function setupLesson() {
   const next = get('lesson-next');
   const answers = new Map();
   let index = 0;
+  let replay = false;
