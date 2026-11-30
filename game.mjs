@@ -55,3 +55,4 @@ function render() {
     const item = document.createElement('li');
     item.textContent = entry;
     return item;
+  }));
