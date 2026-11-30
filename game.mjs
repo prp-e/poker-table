@@ -66,3 +66,4 @@ function render() {
     setText('status', result ? table.result : 'Deal a hand to begin.');
     setText('coach-title', result ? table.showdown ? 'Showdown' : 'The hand ends on a fold' : 'Your first hand');
     setText('coach', result ? `${table.showdown ? 'Compare the revealed hands. The best five cards decide each pot.' : 'The last player in the hand wins the matched chips without showing their cards.'} ${table.canDeal ? 'Your net change is shown next to your seat.' : 'Reset the stacks to play again.'}` : 'Start with 400 chips. Two players post blinds. The dealer gives each player two cards and prompts you when it’s your turn.');
+    setActions(table.canDeal ? [['deal', result ? 'Deal next hand' : 'Deal first hand']] : [['reset', 'Reset stacks']]);
