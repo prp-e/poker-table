@@ -9,3 +9,4 @@ const steps = [
       ['Turn', 'The dealer reveals the fourth community card.'],
       ['River', 'The dealer reveals the fifth and final community card.']
     ]
+  },
