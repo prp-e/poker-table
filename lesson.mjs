@@ -37,3 +37,4 @@ const steps = [
   },
   {
     title: 'Read the showdown',
+    text: 'If everyone else folds, the remaining player wins. If two or more players remain after the river, they reveal their cards. The best hand wins, and equally strong hands split the pot. Open Rules &amp; rankings for the full hand order.',
