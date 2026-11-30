@@ -66,3 +66,4 @@ export class Table {
     this.log = [];
     this.shoe = [...deck];
     for (let index = this.shoe.length - 1; index > 0; index--) {
+      const other = Math.floor(random() * (index + 1));
