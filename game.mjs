@@ -92,3 +92,4 @@ function update() {
     }, 425);
   }
 }
+function reset() {
