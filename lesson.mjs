@@ -73,3 +73,4 @@ export function setupLesson() {
     const cards = step.cards ? example(step.cards[0], 'Your hole cards') + example(step.cards[1], 'Community cards') : '';
     const choices = step.choices?.map((label, number) => `<button aria-pressed="${number === choice}" data-choice="${number}">${label}</button>`).join('');
     content.innerHTML = `<p>${step.text}</p>${terms ? `<dl>${terms}</dl>` : ''}${cards}${choices ? `<p id="lesson-question"><strong>${step.question}</strong></p><div class="lesson-choices" role="group" aria-labelledby="lesson-question">${choices}</div>` : ''}`;
+    feedback.textContent = step.feedback?.[choice] || '';
