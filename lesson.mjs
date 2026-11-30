@@ -15,3 +15,4 @@ const steps = [
     text: 'Everyone starts with 400 play-money chips. The D button moves clockwise after each hand and helps determine who acts first.',
     terms: [
       ['Stack', 'The chips a player has available.'],
+      ['Blinds', 'Forced bets that start the pot. The small blind posts 10 chips and the big blind posts 20.'],
