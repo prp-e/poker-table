@@ -110,3 +110,4 @@ export class Table {
     const index = this.actor;
     const player = this.players[index];
     this.pending.delete(index);
+    if (action === 'fold') {
