@@ -57,3 +57,4 @@ export class Table {
   order(after) {
     return this.players.map((_, index) => (after + 1 + index) % this.players.length);
   }
+  deal(random = Math.random) {
