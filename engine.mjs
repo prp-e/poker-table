@@ -37,3 +37,4 @@ export function bestHand(cards) {
     }
     for (let index = start; index <= cards.length - (5 - selected.length); index++) {
       visit(index + 1, [...selected, cards[index]]);
+    }
