@@ -172,3 +172,4 @@ export class Table {
       const eligible = this.order(this.button).map(index => this.players[index]).filter(player => contributors.includes(player) && !player.folded);
       const best = eligible.reduce((top, player) => top && (!this.showdown || compare(top.hand.score, player.hand.score) >= 0) ? top : player, null);
       const winners = contributors.length === 1 || !eligible.length ? contributors : eligible.filter(player => !this.showdown || compare(player.hand.score, best.hand.score) === 0);
+      winners.forEach((player, index) => {
