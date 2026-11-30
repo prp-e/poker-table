@@ -49,3 +49,4 @@ export class Table {
   button = 3;
   number = 0;
   actor = -1;
+  log = [];
