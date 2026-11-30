@@ -35,3 +35,4 @@ h2 { font-size: 1.55rem; margin: .35rem 0 .75rem; }
 .seat[data-turn="true"] { border-color: var(--gold); background: #1a3b30; }
 .seat[data-winner="true"] { border-color: #a5dda5; }
 .seat[data-folded="true"] .pocket { opacity: .5; }
+.pocket, .board, .seat-info, .seat-status { display: flex; justify-content: center; align-items: center; gap: .3rem; }
