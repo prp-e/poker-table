@@ -89,3 +89,4 @@ export function setupLesson() {
   function finish() {
     try { localStorage.setItem(completionKey, 'yes'); } catch {}
     lesson.hidden = true;
+    layout.hidden = false;
