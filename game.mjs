@@ -42,3 +42,4 @@ function setActions(actions) {
 }
 function render() {
   const playing = table.phase === 'playing';
+  const result = table.phase === 'result';
