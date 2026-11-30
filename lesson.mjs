@@ -106,3 +106,4 @@ export function setupLesson() {
     if (index === steps.length - 1) return finish();
     index++;
     render(true);
+  });
