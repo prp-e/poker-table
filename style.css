@@ -8,3 +8,4 @@
   --panel: #182620;
   --gold: #ebc181;
 }
+* { box-sizing: border-box; }
