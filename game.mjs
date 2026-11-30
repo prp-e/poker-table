@@ -91,3 +91,4 @@ function update() {
       update();
     }, 425);
   }
+}
