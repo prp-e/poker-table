@@ -48,3 +48,4 @@ function render() {
   get('opponents').innerHTML = table.players.slice(1).map((other, index) => renderSeat(other, index + 1)).join('');
   get('human').innerHTML = renderSeat(player, 0);
   get('board').innerHTML = Array.from({length: 5}, (_, index) => card(table.board[index])).join('');
+  get('streets').innerHTML = streets.map((street, index) => `<li ${table.number && table.street === index ? 'aria-current="step"' : ''}>${street}</li>`).join('');
