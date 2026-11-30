@@ -69,3 +69,4 @@ export function setupLesson() {
     const last = index === steps.length - 1;
     get('lesson-progress').textContent = `POKER BASICS · ${index + 1} OF ${steps.length}`;
     title.textContent = step.title;
+    const terms = step.terms?.map(([term, definition]) => `<dt>${term}</dt><dd>${definition}</dd>`).join('');
