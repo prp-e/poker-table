@@ -72,3 +72,4 @@ function render() {
   const options = table.options();
   setText('coach-title', streets[table.street]);
   setText('coach', tips[table.street]);
+  if (table.actor !== 0) {
