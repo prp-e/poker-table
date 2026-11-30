@@ -140,3 +140,4 @@ export class Table {
       if (funded.length === 1) this.price = price;
       return funded.length > 1 || player.wager < price;
     }) ?? -1;
+    if (this.actor >= 0) return;
