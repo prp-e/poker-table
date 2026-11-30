@@ -186,3 +186,4 @@ export class Table {
     const options = this.options();
     if (!options || this.actor === 0) return;
     const player = this.players[this.actor];
+    const [first, second] = player.cards.map(card => ranks.indexOf(card[0]));
