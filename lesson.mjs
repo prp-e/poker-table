@@ -27,3 +27,4 @@ const steps = [
       ['Check', 'Pass without betting when you owe zero chips.'],
       ['Bet', 'Put in the first wager of a betting round.'],
       ['Call', 'Put in enough chips to match the current bet.'],
+      ['Raise', 'Increase the current bet.'],
