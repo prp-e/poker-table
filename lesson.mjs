@@ -19,3 +19,4 @@ const steps = [
       ['Pot', 'The chips players put in during the hand. The winner receives the matched chips.'],
       ['Fixed limit', 'Bets and raises increase by 20 chips preflop and on the flop, then by 40 on the turn and river.']
     ]
+  },
