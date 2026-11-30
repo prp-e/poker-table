@@ -34,3 +34,4 @@ h2 { font-size: 1.55rem; margin: .35rem 0 .75rem; }
 .seat { border: 1px solid transparent; border-radius: .8rem; padding: .35rem .1rem; min-width: 0; }
 .seat[data-turn="true"] { border-color: var(--gold); background: #1a3b30; }
 .seat[data-winner="true"] { border-color: #a5dda5; }
+.seat[data-folded="true"] .pocket { opacity: .5; }
