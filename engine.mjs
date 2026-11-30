@@ -97,3 +97,4 @@ export class Table {
     player.total += paid;
     return paid;
   }
+  options() {
