@@ -128,3 +128,4 @@ export class Table {
     this.advance(index);
   }
   advance(after) {
+    if (this.live.length === 1) {
