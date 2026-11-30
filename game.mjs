@@ -87,3 +87,4 @@ function update() {
   render();
   if (table.phase === 'playing' && table.actor > 0) {
     timer = setTimeout(() => {
+      table.computer();
