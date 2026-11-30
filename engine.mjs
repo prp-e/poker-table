@@ -131,3 +131,4 @@ export class Table {
     if (this.live.length === 1) {
       this.settle();
       return;
+    }
