@@ -105,3 +105,4 @@ export class Table {
     return {call: Math.min(owed, player.chips), raise: canRaise ? owed + this.step : 0, price: this.price};
   }
   act(action) {
+    const options = this.options();
