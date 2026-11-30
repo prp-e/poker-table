@@ -11,3 +11,4 @@ const steps = [
     ]
   },
   {
+    title: 'Follow the chips and the button',
