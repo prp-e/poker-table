@@ -115,3 +115,4 @@ export class Table {
       player.status = 'Folded';
     } else if (action === 'raise') {
       this.pay(player, options.raise);
+      this.price = player.wager;
