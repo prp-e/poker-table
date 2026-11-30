@@ -81,3 +81,4 @@ function render() {
   const actions = [['fold', 'Fold'], ['call', options.call ? `Call ${options.call}${options.call === player.chips ? ' · all-in' : ''}` : 'Check']];
   if (options.raise) actions.push(['raise', options.price ? `Raise to ${options.price + table.step}` : `Bet ${table.step}`]);
   setActions(actions);
+}
