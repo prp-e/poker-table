@@ -87,3 +87,4 @@ export function setupLesson() {
     render(focus);
   }
   function finish() {
+    try { localStorage.setItem(completionKey, 'yes'); } catch {}
