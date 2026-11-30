@@ -61,3 +61,4 @@ export class Table {
     if (this.phase === 'playing' || !this.canDeal) return;
     this.phase = 'playing';
     this.number++;
+    this.street = 0;
