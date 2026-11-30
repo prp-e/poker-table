@@ -50,3 +50,4 @@ h2 { font-size: 1.55rem; margin: .35rem 0 .75rem; }
 .pot { font-weight: 800; margin-bottom: .65rem; color: var(--gold); font-variant-numeric: tabular-nums; }
 .board { gap: clamp(.25rem, 1.2vw, .65rem); }
 .board .card { width: clamp(30px, 11vw, 62px); }
+.streets { display: flex; justify-content: center; gap: .3rem .75rem; padding: 0; margin: .65rem 0 0; list-style: none; flex-wrap: wrap; color: #cfddcf; font-size: .77rem; }
