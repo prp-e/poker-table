@@ -2,7 +2,6 @@ const cacheName = 'poker-table-v3';
 const shell = ['./', './index.html', './style.css', './game.mjs', './engine.mjs', './lesson.mjs', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './cards/back.svg'];
 const cards = [...'234567890JQKA'].flatMap(rank => [...'CDHS'].map(suit => `./cards/${rank}${suit}.svg`));
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(cacheName).then(cache => cache.addAll([...shell, ...cards])).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
   event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('poker-table-') && key !== cacheName).map(key => caches.delete(key)))).then(() => self.clients.claim()));
