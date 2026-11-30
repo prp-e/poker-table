@@ -100,3 +100,4 @@ export function setupLesson() {
     content.querySelectorAll('[data-choice]').forEach(option => option.setAttribute('aria-pressed', String(option === button)));
     feedback.textContent = steps[index].feedback[choice];
     next.disabled = choice !== steps[index].correct;
+  });
