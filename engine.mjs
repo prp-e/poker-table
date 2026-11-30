@@ -39,3 +39,4 @@ export function bestHand(cards) {
       visit(index + 1, [...selected, cards[index]]);
     }
   }
+  visit(0, []);
