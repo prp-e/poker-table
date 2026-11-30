@@ -150,3 +150,4 @@ export class Table {
     const count = this.street === 1 ? 3 : 1;
     for (let index = 0; index < count; index++) this.board.push(this.shoe.pop());
     this.log.push(`Dealer dealt the ${streets[this.street].toLowerCase()}.`);
+    this.price = 0;
