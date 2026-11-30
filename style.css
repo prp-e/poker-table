@@ -84,3 +84,4 @@ dialog ol { padding-left: 1.6rem; }
 @media (max-width: 490px) {
   main { padding: 1rem .55rem; }
   .site-header { padding-inline: .65rem; }
+  .site-header button { font-size: .8rem; }
