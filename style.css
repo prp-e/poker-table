@@ -41,3 +41,4 @@ h2 { font-size: 1.55rem; margin: .35rem 0 .75rem; }
 .card.empty { border: 1px dashed #8aa697; box-shadow: none; background: #132f2455; }
 .seat-info, .seat-status { flex-wrap: wrap; }
 .seat-info { font-size: .9rem; }
+.balance { font-variant-numeric: tabular-nums; color: #e6dabd; }
