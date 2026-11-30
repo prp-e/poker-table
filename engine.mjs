@@ -9,3 +9,4 @@ export function compare(a, b) {
   }
   return 0;
 }
+function scoreFive(cards) {
