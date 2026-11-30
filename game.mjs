@@ -44,3 +44,4 @@ function render() {
   const playing = table.phase === 'playing';
   const result = table.phase === 'result';
   const player = table.players[0];
+  const hand = player.cards.length && !player.folded ? bestHand([...player.cards, ...table.board]) : null;
