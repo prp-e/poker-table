@@ -72,3 +72,4 @@ button.secondary { color: #ffdda5; border-color: #ae8d60; }
 .table-note { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; font-size: .8rem; color: var(--muted); padding: 0 .2rem; }
 .table-note button { margin-left: auto; font-size: .8rem; }
 dialog { border: 1px solid var(--edge); background: var(--panel); color: inherit; border-radius: 18px; width: min(620px, calc(100% - 1rem)); max-height: 85vh; padding: 1.2rem; line-height: 1.55; }
+dialog::backdrop { background: #050b08cc; }
