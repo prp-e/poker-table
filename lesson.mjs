@@ -98,3 +98,4 @@ export function setupLesson() {
     const choice = Number(button.dataset.choice);
     answers.set(index, choice);
     content.querySelectorAll('[data-choice]').forEach(option => option.setAttribute('aria-pressed', String(option === button)));
+    feedback.textContent = steps[index].feedback[choice];
