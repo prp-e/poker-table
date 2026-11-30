@@ -188,3 +188,4 @@ export class Table {
     const player = this.players[this.actor];
     const [first, second] = player.cards.map(card => ranks.indexOf(card[0]));
     const hand = bestHand([...player.cards, ...this.board]);
+    const strength = hand ? hand.score[0] * 0.15 + Math.max(first, second) / 75 : (first + second) / 42 + (first === second ? 0.25 : 0) + (player.cards[0][1] === player.cards[1][1] ? 0.08 : 0);
