@@ -13,3 +13,4 @@ self.addEventListener('fetch', event => {
   event.respondWith(caches.open(cacheName).then(async cache => {
     const request = event.request.mode === 'navigate' ? new URL('./index.html', self.registration.scope) : event.request;
     return await cache.match(request) || fetch(event.request);
+  }));
