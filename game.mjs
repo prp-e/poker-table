@@ -52,3 +52,4 @@ function render() {
   setText('pot', `${result ? 'Final pot' : 'Pot'} · ${result ? [...table.awards.values()].reduce((sum, amount) => sum + amount, 0) : table.pot} chips`);
   setText('hand-number', table.number ? `HAND ${table.number} · ${result ? 'COMPLETE' : streets[table.street].toUpperCase()}` : 'TABLE READY');
   get('history').replaceChildren(...(table.log.length ? [...table.log].reverse() : ['Actions appear here after the first deal.']).map(entry => {
+    const item = document.createElement('li');
