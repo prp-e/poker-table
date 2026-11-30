@@ -6,3 +6,4 @@ const tips = [
   'You have two private cards. Acting later gives you more information about how others value their hands.',
   'The flop reveals three shared cards. Compare your made hand with possible straights or flushes on the board.',
   'The turn adds a fourth shared card and doubles the betting limit. One card remains to improve your hand.',
+  'The river completes the board. Use the best five cards available, even if they all come from the board.'
