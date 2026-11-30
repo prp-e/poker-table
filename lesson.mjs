@@ -102,3 +102,4 @@ export function setupLesson() {
     next.disabled = choice !== steps[index].correct;
   });
   back.addEventListener('click', () => { index--; render(true); });
+  next.addEventListener('click', () => {
