@@ -66,3 +66,4 @@ export function setupLesson() {
   function render(focus) {
     const step = steps[index];
     const choice = answers.get(index);
+    const last = index === steps.length - 1;
