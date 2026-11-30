@@ -41,3 +41,4 @@ const steps = [
     cards: [['AH', 'AD'], ['AC', 'KS', 'KH', '2D', '7S']],
     question: 'You have two aces. The board shows another ace, two kings, a two, and a seven. What is your best hand?',
     choices: ['Two pair', 'Three of a kind', 'Full house'],
+    correct: 2,
