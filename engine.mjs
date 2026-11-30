@@ -62,3 +62,4 @@ export class Table {
     this.phase = 'playing';
     this.number++;
     this.street = 0;
+    this.board = [];
