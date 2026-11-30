@@ -34,3 +34,4 @@ function setText(id, value) {
 }
 function setActions(actions) {
   const container = get('buttons');
+  const next = actions.map(([key, label]) => `<button class="${key === 'fold' ? '' : key === 'raise' ? 'secondary' : 'primary'}" data-action="${key}">${label}</button>`).join('');
