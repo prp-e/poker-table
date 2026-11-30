@@ -133,3 +133,4 @@ export class Table {
       return;
     }
     const funded = this.live.filter(player => player.chips > 0);
+    this.actor = this.order(after).find(index => {
