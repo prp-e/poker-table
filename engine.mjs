@@ -8,3 +8,4 @@ export function compare(a, b) {
     if (a[index] !== b[index]) return a[index] - b[index];
   }
   return 0;
+}
