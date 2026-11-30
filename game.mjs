@@ -50,3 +50,4 @@ function render() {
   get('board').innerHTML = Array.from({length: 5}, (_, index) => card(table.board[index])).join('');
   get('streets').innerHTML = streets.map((street, index) => `<li ${table.number && table.street === index ? 'aria-current="step"' : ''}>${street}</li>`).join('');
   setText('pot', `${result ? 'Final pot' : 'Pot'} · ${result ? [...table.awards.values()].reduce((sum, amount) => sum + amount, 0) : table.pot} chips`);
+  setText('hand-number', table.number ? `HAND ${table.number} · ${result ? 'COMPLETE' : streets[table.street].toUpperCase()}` : 'TABLE READY');
