@@ -90,3 +90,4 @@ function update() {
       table.computer();
       update();
     }, 425);
+  }
