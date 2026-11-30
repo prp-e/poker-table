@@ -139,3 +139,4 @@ export class Table {
       const price = funded.length === 1 ? Math.max(...this.players.filter(other => other !== player).map(other => other.wager)) : this.price;
       if (funded.length === 1) this.price = price;
       return funded.length > 1 || player.wager < price;
+    }) ?? -1;
