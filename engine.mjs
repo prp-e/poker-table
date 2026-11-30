@@ -145,3 +145,4 @@ export class Table {
       this.settle();
       return;
     }
+    this.street++;
