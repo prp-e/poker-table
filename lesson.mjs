@@ -18,3 +18,4 @@ const steps = [
       ['Blinds', 'Forced bets that start the pot. The small blind posts 10 chips and the big blind posts 20.'],
       ['Pot', 'The chips players put in during the hand. The winner receives the matched chips.'],
       ['Fixed limit', 'Bets and raises increase by 20 chips preflop and on the flop, then by 40 on the turn and river.']
+    ]
