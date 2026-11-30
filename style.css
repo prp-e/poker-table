@@ -65,3 +65,4 @@ button.secondary { color: #ffdda5; border-color: #ae8d60; }
 .panel p:not(.eyebrow) { margin: 0; line-height: 1.5; color: #d7dfd4; }
 .coach .made-hand { margin-top: .75rem; padding-top: .65rem; border-top: 1px solid var(--edge); font-weight: 750; }
 .made-hand .pocket { justify-content: start; margin: .45rem 0 0; }
+.made-hand .card { width: clamp(24px, 7vw, 32px); }
