@@ -92,3 +92,4 @@ export function setupLesson() {
     layout.hidden = false;
     (replay ? get('lesson-replay') : get('buttons').querySelector('.primary'))?.focus();
   }
+  content.addEventListener('click', event => {
