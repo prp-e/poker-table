@@ -67,3 +67,4 @@ export function setupLesson() {
     const step = steps[index];
     const choice = answers.get(index);
     const last = index === steps.length - 1;
+    get('lesson-progress').textContent = `POKER BASICS · ${index + 1} OF ${steps.length}`;
