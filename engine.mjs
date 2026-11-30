@@ -121,3 +121,4 @@ export class Table {
       player.status = `${options.price ? 'Raised to' : 'Bet'} ${this.price}`;
     } else {
       this.pay(player, options.call);
+      player.status = options.call ? `Called ${options.call}` : 'Checked';
