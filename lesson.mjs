@@ -93,3 +93,4 @@ export function setupLesson() {
     (replay ? get('lesson-replay') : get('buttons').querySelector('.primary'))?.focus();
   }
   content.addEventListener('click', event => {
+    const button = event.target.closest('[data-choice]');
