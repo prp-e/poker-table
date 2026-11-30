@@ -97,3 +97,4 @@ export function setupLesson() {
     if (!button) return;
     const choice = Number(button.dataset.choice);
     answers.set(index, choice);
+    content.querySelectorAll('[data-choice]').forEach(option => option.setAttribute('aria-pressed', String(option === button)));
