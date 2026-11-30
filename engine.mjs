@@ -182,3 +182,4 @@ export class Table {
     this.result = [...this.awards].map(([player, amount]) => `${player.name} won ${amount}${player.hand ? ` with ${player.hand.name.toLowerCase()}` : ''}`).join(' · ') || 'Uncalled chips returned';
     this.log.push(this.result);
   }
+  computer(random = Math.random) {
