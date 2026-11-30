@@ -14,3 +14,4 @@ button { font: inherit; font-weight: 650; color: inherit; border: 1px solid #607
 button:hover:enabled { background: #324b3d; }
 button:focus-visible { outline: 3px solid #ffe1a5; outline-offset: 3px; }
 button:disabled { opacity: .55; cursor: default; }
+.site-header { min-height: 65px; border-bottom: 1px solid var(--edge); display: flex; justify-content: space-between; align-items: center; padding: .55rem max(1rem, calc((100% - 1240px) / 2)); gap: .75rem; }
