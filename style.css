@@ -62,3 +62,4 @@ button.primary:hover:enabled { background: #ffda9e; }
 button.secondary { color: #ffdda5; border-color: #ae8d60; }
 .sidebar { display: grid; gap: .85rem; }
 .panel { padding: 1rem; }
+.panel p:not(.eyebrow) { margin: 0; line-height: 1.5; color: #d7dfd4; }
