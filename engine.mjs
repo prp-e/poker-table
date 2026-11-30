@@ -98,3 +98,4 @@ export class Table {
     return paid;
   }
   options() {
+    const player = this.players[this.actor];
