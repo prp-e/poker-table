@@ -29,3 +29,4 @@ const steps = [
       ['Call', 'Put in enough chips to match the current bet.'],
       ['Raise', 'Increase the current bet.'],
       ['Fold', 'Give up your hand and any claim to the pot.']
+    ],
