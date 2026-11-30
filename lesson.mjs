@@ -2,3 +2,4 @@ const completionKey = 'poker-table-lesson-complete';
 const steps = [
   {
     title: 'Build the best five-card hand',
+    text: 'You get two private hole cards. The dealer places up to five community cards face up for everyone. Use any five cards from the seven available, including both, one, or neither of your hole cards.',
