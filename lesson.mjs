@@ -52,3 +52,4 @@ function example(cards, label) {
   return `<p>${label}</p><div class="pocket">${images}</div>`;
 }
 export function setupLesson() {
+  const get = id => document.getElementById(id);
