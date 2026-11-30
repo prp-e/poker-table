@@ -6,3 +6,4 @@ export const streets = ['Preflop', 'Flop', 'Turn', 'River'];
 export function compare(a, b) {
   for (let index = 0; index < a.length; index++) {
     if (a[index] !== b[index]) return a[index] - b[index];
+  }
