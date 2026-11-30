@@ -63,3 +63,4 @@ button.secondary { color: #ffdda5; border-color: #ae8d60; }
 .sidebar { display: grid; gap: .85rem; }
 .panel { padding: 1rem; }
 .panel p:not(.eyebrow) { margin: 0; line-height: 1.5; color: #d7dfd4; }
+.coach .made-hand { margin-top: .75rem; padding-top: .65rem; border-top: 1px solid var(--edge); font-weight: 750; }
