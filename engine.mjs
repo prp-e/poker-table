@@ -129,3 +129,4 @@ export class Table {
   }
   advance(after) {
     if (this.live.length === 1) {
+      this.settle();
