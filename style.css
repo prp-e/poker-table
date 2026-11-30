@@ -49,3 +49,4 @@ h2 { font-size: 1.55rem; margin: .35rem 0 .75rem; }
 .middle { margin: .9rem auto; }
 .pot { font-weight: 800; margin-bottom: .65rem; color: var(--gold); font-variant-numeric: tabular-nums; }
 .board { gap: clamp(.25rem, 1.2vw, .65rem); }
+.board .card { width: clamp(30px, 11vw, 62px); }
