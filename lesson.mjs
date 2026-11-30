@@ -78,3 +78,4 @@ export function setupLesson() {
     next.textContent = last ? replay ? 'Return to table' : 'Go to the table' : 'Continue';
     next.disabled = Boolean(step.question && choice !== step.correct);
     if (focus) title.focus();
+  }
