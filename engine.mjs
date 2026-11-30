@@ -177,3 +177,4 @@ export class Table {
         player.chips += share;
         if (contributors.length > 1 && eligible.length) this.awards.set(player, (this.awards.get(player) || 0) + share);
       });
+    }
