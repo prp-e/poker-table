@@ -122,3 +122,4 @@ export class Table {
     } else {
       this.pay(player, options.call);
       player.status = options.call ? `Called ${options.call}` : 'Checked';
+    }
