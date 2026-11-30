@@ -54,3 +54,4 @@ function example(cards, label) {
 export function setupLesson() {
   const get = id => document.getElementById(id);
   const lesson = get('lesson');
+  const layout = get('game-layout');
