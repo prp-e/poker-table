@@ -96,3 +96,4 @@ export function setupLesson() {
     const button = event.target.closest('[data-choice]');
     if (!button) return;
     const choice = Number(button.dataset.choice);
+    answers.set(index, choice);
