@@ -165,3 +165,4 @@ export class Table {
     let previous = 0;
     const levels = [...new Set(this.players.map(player => player.total))].sort((a, b) => a - b);
     for (const level of levels) {
+      if (!level) continue;
