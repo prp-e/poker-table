@@ -64,3 +64,4 @@ function render() {
   }
   if (result || !playing) {
     setText('status', result ? table.result : 'Deal a hand to begin.');
+    setText('coach-title', result ? table.showdown ? 'Showdown' : 'The hand ends on a fold' : 'Your first hand');
