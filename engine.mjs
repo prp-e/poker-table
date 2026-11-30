@@ -23,3 +23,4 @@ function scoreFive(cards) {
   if (flush) return [5, ...values];
   if (straight) return [4, straight];
   if (first === 3) return [3, ...groups.map(group => group[1])];
+  if (first === 2 && second === 2) return [2, high, low, groups[2][1]];
