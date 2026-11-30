@@ -66,3 +66,4 @@ button.secondary { color: #ffdda5; border-color: #ae8d60; }
 .coach .made-hand { margin-top: .75rem; padding-top: .65rem; border-top: 1px solid var(--edge); font-weight: 750; }
 .made-hand .pocket { justify-content: start; margin: .45rem 0 0; }
 .made-hand .card { width: clamp(24px, 7vw, 32px); }
+.history ol { padding-left: 1.3rem; margin: 0; max-height: 235px; overflow: auto; color: var(--muted); }
