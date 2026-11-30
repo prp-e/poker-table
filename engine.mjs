@@ -190,3 +190,4 @@ export class Table {
     const hand = bestHand([...player.cards, ...this.board]);
     const strength = hand ? hand.score[0] * 0.15 + Math.max(first, second) / 75 : (first + second) / 42 + (first === second ? 0.25 : 0) + (player.cards[0][1] === player.cards[1][1] ? 0.08 : 0);
     const decision = strength + random() * 0.55;
+    if (options.raise && decision > 0.92) this.act('raise');
