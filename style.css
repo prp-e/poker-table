@@ -38,3 +38,4 @@ h2 { font-size: 1.55rem; margin: .35rem 0 .75rem; }
 .pocket, .board, .seat-info, .seat-status { display: flex; justify-content: center; align-items: center; gap: .3rem; }
 .pocket { margin-bottom: .45rem; }
 .card { display: block; width: clamp(24px, 8vw, 42px); aspect-ratio: 0.7; object-fit: fill; border-radius: 6%; box-shadow: 0 2px 6px #0008; }
+.card.empty { border: 1px dashed #8aa697; box-shadow: none; background: #132f2455; }
