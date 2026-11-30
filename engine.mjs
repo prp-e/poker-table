@@ -183,3 +183,4 @@ export class Table {
     this.log.push(this.result);
   }
   computer(random = Math.random) {
+    const options = this.options();
