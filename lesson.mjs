@@ -47,3 +47,4 @@ const steps = [
 ];
 const cardNames = {A: 'Ace', K: 'King'};
 const suits = {C: 'clubs', D: 'diamonds', H: 'hearts', S: 'spades'};
+function example(cards, label) {
