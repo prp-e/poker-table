@@ -59,3 +59,4 @@ h2 { font-size: 1.55rem; margin: .35rem 0 .75rem; }
 .buttons { display: flex; flex-wrap: wrap; gap: .45rem; }
 button.primary { background: var(--gold); color: #261d11; border-color: var(--gold); }
 button.primary:hover:enabled { background: #ffda9e; }
+button.secondary { color: #ffdda5; border-color: #ae8d60; }
