@@ -33,3 +33,4 @@ function setText(id, value) {
   if (element.textContent !== value) element.textContent = value;
 }
 function setActions(actions) {
+  const container = get('buttons');
