@@ -36,3 +36,4 @@ const steps = [
     feedback: ['Checking is available when you owe zero chips. Try again.', 'Correct. Calling 20 matches the bet and keeps you in the hand.', 'Raising increases the bet. Try again.', 'Folding gives up your hand. Try again.']
   },
   {
+    title: 'Read the showdown',
