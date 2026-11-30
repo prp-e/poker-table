@@ -112,3 +112,4 @@ export function setupLesson() {
     open(true);
   });
   try {
+    if (localStorage.getItem(completionKey) === 'yes') {
