@@ -194,3 +194,4 @@ export class Table {
     else if (options.call && decision < (this.street ? 0.42 : 0.48)) this.act('fold');
     else this.act('call');
   }
+}
