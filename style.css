@@ -99,3 +99,4 @@ dialog ol { padding-left: 1.6rem; }
 .lesson dl { display: grid; grid-template-columns: minmax(4.75rem, auto) 1fr; gap: .65rem .85rem; margin: 1rem 0; }
 .lesson dt { color: var(--gold); font-weight: 700; }
 .lesson dd { margin: 0; color: #d7dfd4; }
+.lesson-nav, .lesson-choices { display: flex; flex-wrap: wrap; gap: .55rem; }
