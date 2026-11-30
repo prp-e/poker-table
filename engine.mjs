@@ -79,3 +79,4 @@ export class Table {
     const big = seated[headsUp ? 0 : 1];
     for (let card = 0; card < 2; card++) {
       for (const index of seated) this.players[index].cards.push(this.shoe.pop());
+    }
