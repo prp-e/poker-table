@@ -32,3 +32,4 @@ const steps = [
     ],
     question: 'An opponent bets 20 on the flop. You owe 20 and want to stay in without increasing the bet. What do you do?',
     choices: ['Check', 'Call 20', 'Raise to 40', 'Fold'],
+    correct: 1,
