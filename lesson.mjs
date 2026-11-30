@@ -86,3 +86,4 @@ export function setupLesson() {
     lesson.hidden = false;
     render(focus);
   }
+  function finish() {
