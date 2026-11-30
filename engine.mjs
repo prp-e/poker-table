@@ -90,3 +90,4 @@ export class Table {
     }
     this.advance(big);
   }
+  pay(player, amount) {
