@@ -56,3 +56,4 @@ function render() {
     item.textContent = entry;
     return item;
   }));
+  get('reset').disabled = playing;
