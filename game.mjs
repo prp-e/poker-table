@@ -69,3 +69,4 @@ function render() {
     setActions(table.canDeal ? [['deal', result ? 'Deal next hand' : 'Deal first hand']] : [['reset', 'Reset stacks']]);
     return;
   }
+  const options = table.options();
