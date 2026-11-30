@@ -70,3 +70,4 @@ function render() {
     return;
   }
   const options = table.options();
+  setText('coach-title', streets[table.street]);
