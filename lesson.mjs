@@ -23,3 +23,4 @@ const steps = [
   {
     title: 'Choose your move',
     text: 'Your options depend on whether someone has bet. If your stack is too small to match the bet, you can call with the chips you have left. That’s an all-in call.',
+    terms: [
