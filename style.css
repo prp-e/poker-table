@@ -70,3 +70,4 @@ button.secondary { color: #ffdda5; border-color: #ae8d60; }
 .history li { padding: .28rem 0; line-height: 1.4; }
 .history li:first-child { color: #fbf2df; }
 .table-note { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; font-size: .8rem; color: var(--muted); padding: 0 .2rem; }
+.table-note button { margin-left: auto; font-size: .8rem; }
