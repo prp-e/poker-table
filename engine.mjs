@@ -96,3 +96,4 @@ export class Table {
     player.wager += paid;
     player.total += paid;
     return paid;
+  }
