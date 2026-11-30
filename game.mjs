@@ -101,3 +101,4 @@ function reset() {
 get('buttons').addEventListener('click', event => {
   const action = event.target.closest('button')?.dataset.action;
   if (action === 'reset') return reset();
+  if (action === 'deal') table.deal();
