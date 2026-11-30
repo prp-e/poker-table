@@ -63,3 +63,4 @@ function render() {
     get('best-cards').innerHTML = hand.cards.map(card).join('');
   }
   if (result || !playing) {
+    setText('status', result ? table.result : 'Deal a hand to begin.');
