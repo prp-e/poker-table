@@ -120,3 +120,4 @@ export class Table {
       this.pending = new Set(this.order(index).filter(seat => seat !== index && this.live.includes(this.players[seat])));
       player.status = `${options.price ? 'Raised to' : 'Bet'} ${this.price}`;
     } else {
+      this.pay(player, options.call);
