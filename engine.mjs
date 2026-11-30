@@ -127,3 +127,4 @@ export class Table {
     this.log.push(`${player.name} · ${player.status}`);
     this.advance(index);
   }
+  advance(after) {
