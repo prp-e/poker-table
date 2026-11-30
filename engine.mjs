@@ -152,3 +152,4 @@ export class Table {
     this.log.push(`Dealer dealt the ${streets[this.street].toLowerCase()}.`);
     this.price = 0;
     this.raises = 0;
+    this.players.forEach(player => { player.wager = 0; });
