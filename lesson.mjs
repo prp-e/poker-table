@@ -43,3 +43,4 @@ const steps = [
     choices: ['Two pair', 'Three of a kind', 'Full house'],
     correct: 2,
     feedback: ['You can use all three aces and both kings. Try again.', 'The pair of kings also fits into your best five. Try again.', 'Correct. Three aces and two kings make a full house.']
+  }
