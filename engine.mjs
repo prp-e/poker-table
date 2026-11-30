@@ -10,3 +10,4 @@ export function compare(a, b) {
   return 0;
 }
 function scoreFive(cards) {
+  const values = cards.map(card => ranks.indexOf(card[0]) + 2).sort((a, b) => b - a);
