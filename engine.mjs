@@ -86,3 +86,4 @@ export class Table {
     for (const [index, amount, name] of [[small, 10, 'small blind'], [big, 20, 'big blind']]) {
       const paid = this.pay(this.players[index], amount);
       this.players[index].status = `${name} · ${paid}`;
+      this.log.push(`${this.players[index].name} posted the ${paid} ${name}.`);
