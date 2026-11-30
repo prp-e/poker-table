@@ -109,7 +109,6 @@ export function setupLesson() {
     replay = true;
     open(true);
   });
-    if (localStorage.getItem(completionKey) === 'yes') {
       layout.hidden = false;
       return;
     }
