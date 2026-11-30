@@ -125,3 +125,4 @@ export class Table {
     }
     if (!player.chips && !player.folded) player.status += ' · all-in';
     this.log.push(`${player.name} · ${player.status}`);
+    this.advance(index);
