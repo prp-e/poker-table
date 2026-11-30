@@ -77,3 +77,4 @@ function render() {
     setActions([]);
     return;
   }
+  setText('status', options.call ? `Your turn · ${options.call} chips to call` : 'Your turn · You can check');
