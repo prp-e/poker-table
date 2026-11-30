@@ -103,3 +103,4 @@ get('buttons').addEventListener('click', event => {
   if (action === 'reset') return reset();
   if (action === 'deal') table.deal();
   else if (table.actor === 0) table.act(action);
+  update();
