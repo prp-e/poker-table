@@ -116,3 +116,4 @@ export class Table {
     } else if (action === 'raise') {
       this.pay(player, options.raise);
       this.price = player.wager;
+      this.raises++;
