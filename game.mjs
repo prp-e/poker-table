@@ -78,3 +78,4 @@ function render() {
     return;
   }
   setText('status', options.call ? `Your turn · ${options.call} chips to call` : 'Your turn · You can check');
+  const actions = [['fold', 'Fold'], ['call', options.call ? `Call ${options.call}${options.call === player.chips ? ' · all-in' : ''}` : 'Check']];
