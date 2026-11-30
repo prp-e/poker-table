@@ -18,3 +18,4 @@ function scoreFive(cards) {
   const flush = cards.every(card => card[1] === cards[0][1]);
   const straight = unique.length === 5 && (values[0] - values[4] === 4 ? values[0] : values.join() === '14,5,4,3,2' ? 5 : 0);
   if (straight && flush) return [8, straight];
+  if (first === 4) return [7, high, low];
