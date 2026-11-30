@@ -113,3 +113,4 @@ export class Table {
     if (action === 'fold') {
       player.folded = true;
       player.status = 'Folded';
+    } else if (action === 'raise') {
