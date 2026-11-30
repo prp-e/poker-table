@@ -160,3 +160,4 @@ export class Table {
     this.phase = 'result';
     this.actor = -1;
     this.showdown = this.live.length > 1;
+    this.awards = new Map();
