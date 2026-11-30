@@ -100,3 +100,4 @@ dialog ol { padding-left: 1.6rem; }
 .lesson dt { color: var(--gold); font-weight: 700; }
 .lesson dd { margin: 0; color: #d7dfd4; }
 .lesson-nav, .lesson-choices { display: flex; flex-wrap: wrap; gap: .55rem; }
+.lesson-nav { justify-content: space-between; padding-top: .9rem; border-top: 1px solid var(--edge); }
