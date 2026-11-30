@@ -83,3 +83,4 @@ export function setupLesson() {
     index = 0;
     answers.clear();
     layout.hidden = true;
+    lesson.hidden = false;
