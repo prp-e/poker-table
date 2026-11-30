@@ -11,3 +11,4 @@ const tips = [
 let table = new Table();
 let timer;
 function card(code) {
+  if (!code) return '<span class="card empty" aria-hidden="true"></span>';
