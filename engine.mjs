@@ -153,3 +153,4 @@ export class Table {
     this.price = 0;
     this.raises = 0;
     this.players.forEach(player => { player.wager = 0; });
+    this.pending = new Set(this.order(this.button).filter(index => this.live.includes(this.players[index])));
