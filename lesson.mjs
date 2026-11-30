@@ -118,3 +118,4 @@ export function setupLesson() {
     }
   } catch {}
   open(false);
+}
