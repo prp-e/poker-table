@@ -178,3 +178,4 @@ export class Table {
         if (contributors.length > 1 && eligible.length) this.awards.set(player, (this.awards.get(player) || 0) + share);
       });
     }
+    this.players.forEach(player => { player.net = player.chips - player.start; });
