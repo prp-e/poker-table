@@ -51,3 +51,4 @@ function render() {
   get('streets').innerHTML = streets.map((street, index) => `<li ${table.number && table.street === index ? 'aria-current="step"' : ''}>${street}</li>`).join('');
   setText('pot', `${result ? 'Final pot' : 'Pot'} · ${result ? [...table.awards.values()].reduce((sum, amount) => sum + amount, 0) : table.pot} chips`);
   setText('hand-number', table.number ? `HAND ${table.number} · ${result ? 'COMPLETE' : streets[table.street].toUpperCase()}` : 'TABLE READY');
+  get('history').replaceChildren(...(table.log.length ? [...table.log].reverse() : ['Actions appear here after the first deal.']).map(entry => {
