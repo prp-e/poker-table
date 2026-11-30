@@ -84,3 +84,4 @@ function render() {
 }
 function update() {
   clearTimeout(timer);
+  render();
