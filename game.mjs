@@ -83,3 +83,4 @@ function render() {
   setActions(actions);
 }
 function update() {
+  clearTimeout(timer);
