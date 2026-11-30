@@ -96,3 +96,4 @@ dialog ol { padding-left: 1.6rem; }
 .lesson h2 { font-size: clamp(1.75rem, 5vw, 2.65rem); }
 .lesson h2:focus { outline: none; }
 .lesson p, .lesson dd { line-height: 1.55; }
+.lesson dl { display: grid; grid-template-columns: minmax(4.75rem, auto) 1fr; gap: .65rem .85rem; margin: 1rem 0; }
