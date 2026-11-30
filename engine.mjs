@@ -123,3 +123,4 @@ export class Table {
       this.pay(player, options.call);
       player.status = options.call ? `Called ${options.call}` : 'Checked';
     }
+    if (!player.chips && !player.folded) player.status += ' · all-in';
