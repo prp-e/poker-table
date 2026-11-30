@@ -109,3 +109,4 @@ export class Table {
     if (!options || !['fold', 'call', 'raise'].includes(action) || (action === 'raise' && !options.raise)) return;
     const index = this.actor;
     const player = this.players[index];
+    this.pending.delete(index);
