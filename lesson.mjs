@@ -21,3 +21,4 @@ const steps = [
     ]
   },
   {
+    title: 'Choose your move',
