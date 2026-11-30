@@ -56,3 +56,4 @@ export function setupLesson() {
   const lesson = get('lesson');
   const layout = get('game-layout');
   const title = get('lesson-title');
+  const content = get('lesson-content');
