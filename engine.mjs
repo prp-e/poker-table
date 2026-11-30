@@ -64,3 +64,4 @@ export class Table {
     this.street = 0;
     this.board = [];
     this.log = [];
+    this.shoe = [...deck];
