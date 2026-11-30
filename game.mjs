@@ -98,3 +98,4 @@ function reset() {
   table = new Table();
   update();
 }
+get('buttons').addEventListener('click', event => {
