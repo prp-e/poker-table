@@ -17,3 +17,4 @@ button:disabled { opacity: .55; cursor: default; }
 .site-header { min-height: 65px; border-bottom: 1px solid var(--edge); display: flex; justify-content: space-between; align-items: center; padding: .55rem max(1rem, calc((100% - 1240px) / 2)); gap: .75rem; }
 .brand { display: flex; align-items: center; gap: .55rem; font: bold clamp(1.2rem, 3vw, 1.65rem) Georgia, serif; white-space: nowrap; }
 .brand img { width: 32px; height: 32px; border-radius: 50%; }
+.dealer span { color: var(--gold); margin-right: .35rem; }
