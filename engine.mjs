@@ -67,3 +67,4 @@ export class Table {
     this.shoe = [...deck];
     for (let index = this.shoe.length - 1; index > 0; index--) {
       const other = Math.floor(random() * (index + 1));
+      [this.shoe[index], this.shoe[other]] = [this.shoe[other], this.shoe[index]];
