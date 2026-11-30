@@ -93,3 +93,4 @@ function update() {
   }
 }
 function reset() {
+  if (table.phase === 'playing') return;
