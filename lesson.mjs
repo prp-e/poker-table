@@ -82,3 +82,4 @@ export function setupLesson() {
   function open(focus) {
     index = 0;
     answers.clear();
+    layout.hidden = true;
