@@ -13,3 +13,4 @@ function scoreFive(cards) {
   const values = cards.map(card => ranks.indexOf(card[0]) + 2).sort((a, b) => b - a);
   const unique = [...new Set(values)];
   const groups = unique.map(value => [values.filter(rank => rank === value).length, value]);
+  groups.sort(([countA, rankA], [countB, rankB]) => countB - countA || rankB - rankA);
