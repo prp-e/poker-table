@@ -111,3 +111,4 @@ export class Table {
     const player = this.players[index];
     this.pending.delete(index);
     if (action === 'fold') {
+      player.folded = true;
