@@ -95,3 +95,4 @@ dialog ol { padding-left: 1.6rem; }
 .lesson { max-width: 720px; padding: clamp(1rem, 4vw, 2rem); }
 .lesson h2 { font-size: clamp(1.75rem, 5vw, 2.65rem); }
 .lesson h2:focus { outline: none; }
+.lesson p, .lesson dd { line-height: 1.55; }
