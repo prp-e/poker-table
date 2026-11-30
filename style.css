@@ -32,3 +32,4 @@ h2 { font-size: 1.55rem; margin: .35rem 0 .75rem; }
 .dealer { display: inline-block; font-size: .82rem; letter-spacing: .04em; color: #f6e2c0; padding: .4rem .75rem; background: #17352c; border: 1px solid #587263; border-radius: 2rem; }
 .opponents { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .25rem; margin: .75rem auto 0; max-width: 580px; }
 .seat { border: 1px solid transparent; border-radius: .8rem; padding: .35rem .1rem; min-width: 0; }
+.seat[data-turn="true"] { border-color: var(--gold); background: #1a3b30; }
