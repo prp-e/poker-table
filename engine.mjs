@@ -166,3 +166,4 @@ export class Table {
     const levels = [...new Set(this.players.map(player => player.total))].sort((a, b) => a - b);
     for (const level of levels) {
       if (!level) continue;
+      const contributors = this.players.filter(player => player.total >= level);
