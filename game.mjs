@@ -62,3 +62,4 @@ function render() {
     setText('made-hand-name', `Your best five · ${hand.name}`);
     get('best-cards').innerHTML = hand.cards.map(card).join('');
   }
+  if (result || !playing) {
