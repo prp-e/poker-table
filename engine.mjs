@@ -146,3 +146,4 @@ export class Table {
       return;
     }
     this.street++;
+    this.shoe.pop();
