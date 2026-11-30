@@ -104,3 +104,4 @@ dialog ol { padding-left: 1.6rem; }
 .lesson .pocket { justify-content: flex-start; }
 .lesson .card { width: clamp(32px, 10vw, 50px); }
 .lesson-choices button[aria-pressed="true"] { border-color: var(--gold); }
+#lesson-feedback { color: var(--gold); }
