@@ -18,3 +18,4 @@ function card(code) {
 function renderSeat(player, index) {
   const visible = index === 0 || (table.phase === 'result' && table.showdown && !player.folded);
   const cards = player.cards.length ? player.cards.map(code => card(visible ? code : 'back')).join('') : card() + card();
+  const button = table.number && table.button === index ? '<span class="marker" aria-label="Dealer button">D</span>' : '';
