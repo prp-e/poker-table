@@ -94,3 +94,4 @@ export function setupLesson() {
   }
   content.addEventListener('click', event => {
     const button = event.target.closest('[data-choice]');
+    if (!button) return;
