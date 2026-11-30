@@ -14,3 +14,4 @@ function card(code) {
   if (!code) return '<span class="card empty" aria-hidden="true"></span>';
   const alt = code === 'back' ? 'Face-down card' : `${labels[code[0]] || code[0]} of ${suitNames[code[1]]}`;
   return `<img class="card" src="./cards/${code}.svg" alt="${alt}">`;
+}
