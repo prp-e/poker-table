@@ -113,3 +113,4 @@ export function setupLesson() {
   });
   try {
     if (localStorage.getItem(completionKey) === 'yes') {
+      layout.hidden = false;
