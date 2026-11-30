@@ -53,3 +53,4 @@ function render() {
   setText('hand-number', table.number ? `HAND ${table.number} · ${result ? 'COMPLETE' : streets[table.street].toUpperCase()}` : 'TABLE READY');
   get('history').replaceChildren(...(table.log.length ? [...table.log].reverse() : ['Actions appear here after the first deal.']).map(entry => {
     const item = document.createElement('li');
+    item.textContent = entry;
