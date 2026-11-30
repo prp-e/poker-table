@@ -85,3 +85,4 @@ function render() {
 function update() {
   clearTimeout(timer);
   render();
+  if (table.phase === 'playing' && table.actor > 0) {
