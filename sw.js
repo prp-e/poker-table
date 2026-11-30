@@ -3,3 +3,4 @@ const shell = ['./', './index.html', './style.css', './game.mjs', './engine.mjs'
 const cards = [...'234567890JQKA'].flatMap(rank => [...'CDHS'].map(suit => `./cards/${rank}${suit}.svg`));
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll([...shell, ...cards])));
+});
