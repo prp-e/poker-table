@@ -91,3 +91,4 @@ export function setupLesson() {
     lesson.hidden = true;
     layout.hidden = false;
     (replay ? get('lesson-replay') : get('buttons').querySelector('.primary'))?.focus();
+  }
