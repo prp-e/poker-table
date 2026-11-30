@@ -54,3 +54,4 @@ function render() {
   get('history').replaceChildren(...(table.log.length ? [...table.log].reverse() : ['Actions appear here after the first deal.']).map(entry => {
     const item = document.createElement('li');
     item.textContent = entry;
+    return item;
