@@ -87,3 +87,4 @@ export class Table {
       const paid = this.pay(this.players[index], amount);
       this.players[index].status = `${name} · ${paid}`;
       this.log.push(`${this.players[index].name} posted the ${paid} ${name}.`);
+    }
