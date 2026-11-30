@@ -90,3 +90,4 @@ export function setupLesson() {
     try { localStorage.setItem(completionKey, 'yes'); } catch {}
     lesson.hidden = true;
     layout.hidden = false;
+    (replay ? get('lesson-replay') : get('buttons').querySelector('.primary'))?.focus();
