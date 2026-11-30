@@ -21,3 +21,4 @@ function renderSeat(player, index) {
   const button = table.number && table.button === index ? '<span class="marker" aria-label="Dealer button">D</span>' : '';
   const status = table.phase === 'result' && visible && !player.folded && table.showdown && player.cards.length ? player.hand.name : player.status;
   const net = table.phase === 'result' ? `<span class="net" data-loss="${player.net < 0}">${player.net > 0 ? '+' : ''}${player.net} net</span>` : '';
+  const winner = Boolean(table.phase === 'result' && table.awards.has(player));
