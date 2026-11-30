@@ -108,3 +108,4 @@ get('buttons').addEventListener('click', event => {
 get('rules-open').addEventListener('click', () => get('rules').showModal());
 get('reset').addEventListener('click', reset);
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  navigator.serviceWorker.register('./sw.js').catch(error => console.warn('Offline setup failed', error));
