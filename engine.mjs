@@ -33,3 +33,4 @@ export function bestHand(cards) {
     if (selected.length === 5) {
       const score = scoreFive(selected);
       if (!best || compare(score, best.score) > 0) best = {score, cards: selected, name: score[0] === 8 && score[1] === 14 ? 'Royal flush' : handNames[score[0]]};
+      return;
