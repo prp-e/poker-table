@@ -30,3 +30,4 @@ const steps = [
       ['Raise', 'Increase the current bet.'],
       ['Fold', 'Give up your hand and any claim to the pot.']
     ],
+    question: 'An opponent bets 20 on the flop. You owe 20 and want to stay in without increasing the bet. What do you do?',
