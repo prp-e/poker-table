@@ -7,3 +7,4 @@ const steps = [
       ['Preflop', 'Betting starts after each player gets two hole cards.'],
       ['Flop', 'The dealer reveals three community cards.'],
       ['Turn', 'The dealer reveals the fourth community card.'],
+      ['River', 'The dealer reveals the fifth and final community card.']
