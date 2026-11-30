@@ -124,3 +124,4 @@ export class Table {
       player.status = options.call ? `Called ${options.call}` : 'Checked';
     }
     if (!player.chips && !player.folded) player.status += ' · all-in';
+    this.log.push(`${player.name} · ${player.status}`);
