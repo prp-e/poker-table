@@ -63,3 +63,4 @@ export function setupLesson() {
   const answers = new Map();
   let index = 0;
   let replay = false;
+  function render(focus) {
