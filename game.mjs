@@ -26,3 +26,4 @@ function renderSeat(player, index) {
     <div class="pocket">${cards}</div>
     <div class="seat-info"><strong>${player.name}</strong>${button}<span class="balance">${player.chips} chips</span></div>
     <div class="seat-status">${status}${net}</div>
+  </article>`;
