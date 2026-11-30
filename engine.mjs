@@ -48,3 +48,4 @@ export class Table {
   phase = 'ready';
   button = 3;
   number = 0;
+  actor = -1;
