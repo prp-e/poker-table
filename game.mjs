@@ -73,3 +73,4 @@ function render() {
   setText('coach-title', streets[table.street]);
   setText('coach', tips[table.street]);
   if (table.actor !== 0) {
+    setText('status', `${table.players[table.actor].name} to act`);
