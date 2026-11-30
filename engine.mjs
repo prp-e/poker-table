@@ -114,3 +114,4 @@ export class Table {
       player.folded = true;
       player.status = 'Folded';
     } else if (action === 'raise') {
+      this.pay(player, options.raise);
