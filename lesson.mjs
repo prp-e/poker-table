@@ -111,3 +111,4 @@ export function setupLesson() {
     replay = true;
     open(true);
   });
+  try {
