@@ -50,3 +50,4 @@ export class Table {
   number = 0;
   actor = -1;
   log = [];
+  get pot() { return this.players.reduce((sum, player) => sum + (player.total || 0), 0); }
