@@ -65,3 +65,4 @@ export function setupLesson() {
   let replay = false;
   function render(focus) {
     const step = steps[index];
+    const choice = answers.get(index);
