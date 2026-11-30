@@ -65,3 +65,4 @@ export class Table {
     this.board = [];
     this.log = [];
     this.shoe = [...deck];
+    for (let index = this.shoe.length - 1; index > 0; index--) {
