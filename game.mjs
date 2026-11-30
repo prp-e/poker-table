@@ -89,3 +89,4 @@ function update() {
     timer = setTimeout(() => {
       table.computer();
       update();
+    }, 425);
