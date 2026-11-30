@@ -8,3 +8,4 @@ const tips = [
   'The turn adds a fourth shared card and doubles the betting limit. One card remains to improve your hand.',
   'The river completes the board. Use the best five cards available, even if they all come from the board.'
 ];
+let table = new Table();
