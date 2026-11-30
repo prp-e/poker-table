@@ -76,3 +76,4 @@ function render() {
     setText('status', `${table.players[table.actor].name} to act`);
     setActions([]);
     return;
+  }
