@@ -80,3 +80,4 @@ dialog ol { padding-left: 1.6rem; }
   .layout { grid-template-columns: minmax(0, 1fr); }
   .sidebar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .table-note { grid-column: 1 / -1; }
+}
