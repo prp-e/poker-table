@@ -56,3 +56,4 @@ h2 { font-size: 1.55rem; margin: .35rem 0 .75rem; }
 .human .card { width: clamp(36px, 12vw, 55px); }
 .actions { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .8rem; padding: .9rem .55rem .25rem; min-height: 83px; }
 #status { margin: .3rem 0 0; font-weight: 650; }
+.buttons { display: flex; flex-wrap: wrap; gap: .45rem; }
