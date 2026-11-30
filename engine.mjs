@@ -167,3 +167,4 @@ export class Table {
     for (const level of levels) {
       if (!level) continue;
       const contributors = this.players.filter(player => player.total >= level);
+      const amount = (level - previous) * contributors.length;
