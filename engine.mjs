@@ -104,3 +104,4 @@ export class Table {
     const canRaise = this.raises < 4 && player.chips >= owed + this.step && this.live.some(other => other !== player && other.chips > 0);
     return {call: Math.min(owed, player.chips), raise: canRaise ? owed + this.step : 0, price: this.price};
   }
+  act(action) {
