@@ -54,3 +54,4 @@ h2 { font-size: 1.55rem; margin: .35rem 0 .75rem; }
 .streets [aria-current] { color: #ffe0a6; font-weight: 800; text-decoration: underline; text-underline-offset: 4px; }
 .human { margin: 0 auto; max-width: 230px; }
 .human .card { width: clamp(36px, 12vw, 55px); }
+.actions { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .8rem; padding: .9rem .55rem .25rem; min-height: 83px; }
