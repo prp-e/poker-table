@@ -58,3 +58,4 @@ export class Table {
     return this.players.map((_, index) => (after + 1 + index) % this.players.length);
   }
   deal(random = Math.random) {
+    if (this.phase === 'playing' || !this.canDeal) return;
