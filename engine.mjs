@@ -192,3 +192,4 @@ export class Table {
     const decision = strength + random() * 0.55;
     if (options.raise && decision > 0.92) this.act('raise');
     else if (options.call && decision < (this.street ? 0.42 : 0.48)) this.act('fold');
+    else this.act('call');
