@@ -16,3 +16,4 @@ function card(code) {
   return `<img class="card" src="./cards/${code}.svg" alt="${alt}">`;
 }
 function renderSeat(player, index) {
+  const visible = index === 0 || (table.phase === 'result' && table.showdown && !player.folded);
