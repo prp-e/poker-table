@@ -93,3 +93,4 @@ export class Table {
   pay(player, amount) {
     const paid = Math.min(player.chips, amount);
     player.chips -= paid;
+    player.wager += paid;
