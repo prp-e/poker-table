@@ -51,3 +51,4 @@ export class Table {
   actor = -1;
   log = [];
   get pot() { return this.players.reduce((sum, player) => sum + (player.total || 0), 0); }
+  get live() { return this.players.filter(player => player.cards.length && !player.folded); }
