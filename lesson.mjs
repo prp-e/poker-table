@@ -59,3 +59,4 @@ export function setupLesson() {
   const content = get('lesson-content');
   const feedback = get('lesson-feedback');
   const back = get('lesson-back');
+  const next = get('lesson-next');
