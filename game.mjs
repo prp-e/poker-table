@@ -32,3 +32,4 @@ function setText(id, value) {
   const element = get(id);
   if (element.textContent !== value) element.textContent = value;
 }
+function setActions(actions) {
