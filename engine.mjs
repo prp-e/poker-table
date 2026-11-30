@@ -147,3 +147,4 @@ export class Table {
     }
     this.street++;
     this.shoe.pop();
+    const count = this.street === 1 ? 3 : 1;
