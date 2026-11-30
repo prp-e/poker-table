@@ -15,3 +15,4 @@ function card(code) {
   const alt = code === 'back' ? 'Face-down card' : `${labels[code[0]] || code[0]} of ${suitNames[code[1]]}`;
   return `<img class="card" src="./cards/${code}.svg" alt="${alt}">`;
 }
+function renderSeat(player, index) {
