@@ -21,3 +21,4 @@ button:disabled { opacity: .55; cursor: default; }
 main { max-width: 1272px; margin: auto; padding: 1.5rem 1rem 2rem; }
 .intro { display: flex; gap: .75rem 2rem; justify-content: space-between; align-items: end; flex-wrap: wrap; margin-bottom: 1.1rem; }
 .intro p { margin: 0; color: var(--muted); }
+.eyebrow, .intro .eyebrow { margin: 0; color: var(--gold); letter-spacing: .13em; font-size: .75rem; font-weight: 750; }
