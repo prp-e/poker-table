@@ -70,3 +70,4 @@ export class Table {
       [this.shoe[index], this.shoe[other]] = [this.shoe[other], this.shoe[index]];
     }
     for (const player of this.players) {
+      Object.assign(player, {cards: [], total: 0, wager: 0, net: 0, folded: false, start: player.chips, status: player.chips ? 'In hand' : 'Sitting out'});
