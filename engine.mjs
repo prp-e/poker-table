@@ -162,3 +162,4 @@ export class Table {
     this.showdown = this.live.length > 1;
     this.awards = new Map();
     for (const player of this.live) player.hand = this.showdown ? bestHand([...player.cards, ...this.board]) : null;
+    let previous = 0;
