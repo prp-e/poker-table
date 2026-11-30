@@ -28,3 +28,4 @@ function renderSeat(player, index) {
     <div class="seat-status">${status}${net}</div>
   </article>`;
 }
+function setText(id, value) {
