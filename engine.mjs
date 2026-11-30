@@ -47,3 +47,4 @@ export class Table {
   board = [];
   phase = 'ready';
   button = 3;
+  number = 0;
