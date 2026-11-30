@@ -100,3 +100,4 @@ export class Table {
   options() {
     const player = this.players[this.actor];
     if (this.phase !== 'playing' || !player) return null;
+    const owed = Math.max(0, this.price - player.wager);
