@@ -81,3 +81,4 @@ export class Table {
       for (const index of seated) this.players[index].cards.push(this.shoe.pop());
     }
     this.price = 20;
+    this.raises = 0;
