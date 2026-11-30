@@ -106,3 +106,4 @@ get('buttons').addEventListener('click', event => {
   update();
 });
 get('rules-open').addEventListener('click', () => get('rules').showModal());
+get('reset').addEventListener('click', reset);
