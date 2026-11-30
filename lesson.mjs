@@ -39,3 +39,4 @@ const steps = [
     title: 'Read the showdown',
     text: 'If everyone else folds, the remaining player wins. If two or more players remain after the river, they reveal their cards. The best hand wins, and equally strong hands split the pot. Open Rules &amp; rankings for the full hand order.',
     cards: [['AH', 'AD'], ['AC', 'KS', 'KH', '2D', '7S']],
+    question: 'You have two aces. The board shows another ace, two kings, a two, and a seven. What is your best hand?',
