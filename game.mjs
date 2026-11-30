@@ -95,3 +95,4 @@ function update() {
 function reset() {
   if (table.phase === 'playing') return;
   if (table.number && table.canDeal && !window.confirm('Reset all four stacks to 400 chips?')) return;
+  table = new Table();
