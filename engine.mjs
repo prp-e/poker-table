@@ -89,3 +89,4 @@ export class Table {
       this.log.push(`${this.players[index].name} posted the ${paid} ${name}.`);
     }
     this.advance(big);
+  }
