@@ -41,3 +41,4 @@ export function bestHand(cards) {
   }
   visit(0, []);
   return best;
+}
