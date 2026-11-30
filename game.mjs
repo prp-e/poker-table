@@ -4,3 +4,4 @@ const labels = {A: 'Ace', K: 'King', Q: 'Queen', J: 'Jack', 0: '10'};
 const suitNames = {C: 'clubs', D: 'diamonds', H: 'hearts', S: 'spades'};
 const tips = [
   'You have two private cards. Acting later gives you more information about how others value their hands.',
+  'The flop reveals three shared cards. Compare your made hand with possible straights or flushes on the board.',
