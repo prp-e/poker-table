@@ -51,3 +51,4 @@ h2 { font-size: 1.55rem; margin: .35rem 0 .75rem; }
 .board { gap: clamp(.25rem, 1.2vw, .65rem); }
 .board .card { width: clamp(30px, 11vw, 62px); }
 .streets { display: flex; justify-content: center; gap: .3rem .75rem; padding: 0; margin: .65rem 0 0; list-style: none; flex-wrap: wrap; color: #cfddcf; font-size: .77rem; }
+.streets [aria-current] { color: #ffe0a6; font-weight: 800; text-decoration: underline; text-underline-offset: 4px; }
