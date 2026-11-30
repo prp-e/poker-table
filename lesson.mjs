@@ -84,3 +84,4 @@ export function setupLesson() {
     answers.clear();
     layout.hidden = true;
     lesson.hidden = false;
+    render(focus);
