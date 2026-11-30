@@ -105,3 +105,4 @@ get('buttons').addEventListener('click', event => {
   else if (table.actor === 0) table.act(action);
   update();
 });
+get('rules-open').addEventListener('click', () => get('rules').showModal());
