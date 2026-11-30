@@ -16,3 +16,4 @@ const steps = [
     terms: [
       ['Stack', 'The chips a player has available.'],
       ['Blinds', 'Forced bets that start the pot. The small blind posts 10 chips and the big blind posts 20.'],
+      ['Pot', 'The chips players put in during the hand. The winner receives the matched chips.'],
