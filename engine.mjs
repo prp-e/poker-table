@@ -55,3 +55,4 @@ export class Table {
   get step() { return this.street < 2 ? 20 : 40; }
   get canDeal() { return this.players[0].chips > 0 && this.players.filter(player => player.chips > 0).length >= 2; }
   order(after) {
+    return this.players.map((_, index) => (after + 1 + index) % this.players.length);
