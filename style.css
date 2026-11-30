@@ -11,3 +11,4 @@
 * { box-sizing: border-box; }
 body { margin: 0; }
 button { font: inherit; font-weight: 650; color: inherit; border: 1px solid #60766a; background: #20332a; border-radius: 9px; padding: .55rem .85rem; min-height: 44px; cursor: pointer; }
+button:hover:enabled { background: #324b3d; }
