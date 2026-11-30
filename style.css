@@ -46,3 +46,4 @@ h2 { font-size: 1.55rem; margin: .35rem 0 .75rem; }
 .marker, .net { border-radius: 1rem; padding: .08rem .33rem; background: #e9c588; color: #292010; font-size: .72rem; font-weight: 750; }
 .net { background: #d2ebcd; }
 .net[data-loss="true"] { background: #f1d3cc; }
+.middle { margin: .9rem auto; }
