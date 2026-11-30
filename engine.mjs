@@ -27,3 +27,4 @@ function scoreFive(cards) {
   if (first === 2) return [1, ...groups.map(group => group[1])];
   return [0, ...values];
 }
+export function bestHand(cards) {
