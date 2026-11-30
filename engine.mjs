@@ -157,3 +157,4 @@ export class Table {
     this.advance(this.button);
   }
   settle() {
+    this.phase = 'result';
