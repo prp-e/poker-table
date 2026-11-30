@@ -105,3 +105,4 @@ export function setupLesson() {
   next.addEventListener('click', () => {
     if (index === steps.length - 1) return finish();
     index++;
+    render(true);
