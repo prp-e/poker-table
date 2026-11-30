@@ -101,3 +101,4 @@ export function setupLesson() {
     feedback.textContent = steps[index].feedback[choice];
     next.disabled = choice !== steps[index].correct;
   });
+  back.addEventListener('click', () => { index--; render(true); });
