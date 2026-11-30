@@ -184,3 +184,4 @@ export class Table {
   }
   computer(random = Math.random) {
     const options = this.options();
+    if (!options || this.actor === 0) return;
