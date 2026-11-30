@@ -13,3 +13,4 @@ const steps = [
   {
     title: 'Follow the chips and the button',
     text: 'Everyone starts with 400 play-money chips. The D button moves clockwise after each hand and helps determine who acts first.',
+    terms: [
