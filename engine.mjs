@@ -69,3 +69,4 @@ export class Table {
       const other = Math.floor(random() * (index + 1));
       [this.shoe[index], this.shoe[other]] = [this.shoe[other], this.shoe[index]];
     }
+    for (const player of this.players) {
