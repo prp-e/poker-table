@@ -14,3 +14,4 @@ self.addEventListener('fetch', event => {
     const request = event.request.mode === 'navigate' ? new URL('./index.html', self.registration.scope) : event.request;
     return await cache.match(request) || fetch(event.request);
   }));
+});
