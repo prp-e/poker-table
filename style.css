@@ -68,3 +68,4 @@ button.secondary { color: #ffdda5; border-color: #ae8d60; }
 .made-hand .card { width: clamp(24px, 7vw, 32px); }
 .history ol { padding-left: 1.3rem; margin: 0; max-height: 235px; overflow: auto; color: var(--muted); }
 .history li { padding: .28rem 0; line-height: 1.4; }
+.history li:first-child { color: #fbf2df; }
