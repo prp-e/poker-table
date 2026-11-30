@@ -59,3 +59,4 @@ export class Table {
   }
   deal(random = Math.random) {
     if (this.phase === 'playing' || !this.canDeal) return;
+    this.phase = 'playing';
