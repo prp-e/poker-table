@@ -103,3 +103,4 @@ export function setupLesson() {
   });
   back.addEventListener('click', () => { index--; render(true); });
   next.addEventListener('click', () => {
+    if (index === steps.length - 1) return finish();
