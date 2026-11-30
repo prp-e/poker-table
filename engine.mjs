@@ -156,3 +156,4 @@ export class Table {
     this.pending = new Set(this.order(this.button).filter(index => this.live.includes(this.players[index])));
     this.advance(this.button);
   }
+  settle() {
