@@ -117,3 +117,4 @@ export class Table {
       this.pay(player, options.raise);
       this.price = player.wager;
       this.raises++;
+      this.pending = new Set(this.order(index).filter(seat => seat !== index && this.live.includes(this.players[seat])));
