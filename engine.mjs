@@ -28,3 +28,4 @@ function scoreFive(cards) {
   return [0, ...values];
 }
 export function bestHand(cards) {
+  let best;
