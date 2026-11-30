@@ -20,3 +20,4 @@ const steps = [
       ['Fixed limit', 'Bets and raises increase by 20 chips preflop and on the flop, then by 40 on the turn and river.']
     ]
   },
+  {
