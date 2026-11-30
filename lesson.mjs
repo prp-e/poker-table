@@ -79,3 +79,4 @@ export function setupLesson() {
     next.disabled = Boolean(step.question && choice !== step.correct);
     if (focus) title.focus();
   }
+  function open(focus) {
