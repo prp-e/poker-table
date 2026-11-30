@@ -83,3 +83,4 @@ export class Table {
     this.price = 20;
     this.raises = 0;
     this.pending = new Set(seated);
+    for (const [index, amount, name] of [[small, 10, 'small blind'], [big, 20, 'big blind']]) {
