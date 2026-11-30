@@ -80,3 +80,4 @@ export function setupLesson() {
     if (focus) title.focus();
   }
   function open(focus) {
+    index = 0;
