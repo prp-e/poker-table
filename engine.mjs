@@ -158,3 +158,4 @@ export class Table {
   }
   settle() {
     this.phase = 'result';
+    this.actor = -1;
