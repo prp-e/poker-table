@@ -109,3 +109,4 @@ export function setupLesson() {
   });
   get('lesson-replay').addEventListener('click', () => {
     replay = true;
+    open(true);
