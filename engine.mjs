@@ -143,3 +143,4 @@ export class Table {
     if (this.actor >= 0) return;
     if (this.street === 3) {
       this.settle();
+      return;
