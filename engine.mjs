@@ -151,3 +151,4 @@ export class Table {
     for (let index = 0; index < count; index++) this.board.push(this.shoe.pop());
     this.log.push(`Dealer dealt the ${streets[this.street].toLowerCase()}.`);
     this.price = 0;
+    this.raises = 0;
