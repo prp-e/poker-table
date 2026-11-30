@@ -116,3 +116,4 @@ export function setupLesson() {
       layout.hidden = false;
       return;
     }
+  } catch {}
