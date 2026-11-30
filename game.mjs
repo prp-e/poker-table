@@ -38,3 +38,4 @@ function setActions(actions) {
   if (container.innerHTML === next) return;
   const focused = container.contains(document.activeElement);
   container.innerHTML = next;
+  if (focused || document.activeElement === get('status')) (container.querySelector('.primary') || get('status')).focus();
