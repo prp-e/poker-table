@@ -21,3 +21,4 @@ function scoreFive(cards) {
   if (first === 4) return [7, high, low];
   if (first === 3 && second === 2) return [6, high, low];
   if (flush) return [5, ...values];
+  if (straight) return [4, straight];
