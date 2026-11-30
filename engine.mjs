@@ -135,3 +135,4 @@ export class Table {
     const funded = this.live.filter(player => player.chips > 0);
     this.actor = this.order(after).find(index => {
       const player = this.players[index];
+      if (!this.pending.has(index) || player.folded || !player.chips) return false;
