@@ -179,3 +179,4 @@ export class Table {
       });
     }
     this.players.forEach(player => { player.net = player.chips - player.start; });
+    this.result = [...this.awards].map(([player, amount]) => `${player.name} won ${amount}${player.hand ? ` with ${player.hand.name.toLowerCase()}` : ''}`).join(' · ') || 'Uncalled chips returned';
