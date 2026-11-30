@@ -18,3 +18,4 @@ button:disabled { opacity: .55; cursor: default; }
 .brand { display: flex; align-items: center; gap: .55rem; font: bold clamp(1.2rem, 3vw, 1.65rem) Georgia, serif; white-space: nowrap; }
 .brand img { width: 32px; height: 32px; border-radius: 50%; }
 .dealer span { color: var(--gold); margin-right: .35rem; }
+main { max-width: 1272px; margin: auto; padding: 1.5rem 1rem 2rem; }
