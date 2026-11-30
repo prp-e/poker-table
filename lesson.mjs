@@ -109,7 +109,6 @@ export function setupLesson() {
     replay = true;
     open(true);
   });
-      layout.hidden = false;
       return;
     }
   } catch {}
