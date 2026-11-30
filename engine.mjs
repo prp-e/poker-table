@@ -91,3 +91,4 @@ export class Table {
     this.advance(big);
   }
   pay(player, amount) {
+    const paid = Math.min(player.chips, amount);
