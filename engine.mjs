@@ -54,3 +54,4 @@ export class Table {
   get live() { return this.players.filter(player => player.cards.length && !player.folded); }
   get step() { return this.street < 2 ? 20 : 40; }
   get canDeal() { return this.players[0].chips > 0 && this.players.filter(player => player.chips > 0).length >= 2; }
+  order(after) {
