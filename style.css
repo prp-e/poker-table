@@ -69,3 +69,4 @@ button.secondary { color: #ffdda5; border-color: #ae8d60; }
 .history ol { padding-left: 1.3rem; margin: 0; max-height: 235px; overflow: auto; color: var(--muted); }
 .history li { padding: .28rem 0; line-height: 1.4; }
 .history li:first-child { color: #fbf2df; }
+.table-note { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; font-size: .8rem; color: var(--muted); padding: 0 .2rem; }
