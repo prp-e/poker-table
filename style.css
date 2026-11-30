@@ -87,3 +87,4 @@ dialog ol { padding-left: 1.6rem; }
   .site-header button { font-size: .8rem; }
   .game { padding: .35rem; }
   .sidebar { grid-template-columns: minmax(0, 1fr); }
+  .balance { flex-basis: 100%; }
