@@ -63,3 +63,4 @@ export class Table {
     this.number++;
     this.street = 0;
     this.board = [];
+    this.log = [];
