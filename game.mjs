@@ -37,3 +37,4 @@ function setActions(actions) {
   const next = actions.map(([key, label]) => `<button class="${key === 'fold' ? '' : key === 'raise' ? 'secondary' : 'primary'}" data-action="${key}">${label}</button>`).join('');
   if (container.innerHTML === next) return;
   const focused = container.contains(document.activeElement);
+  container.innerHTML = next;
