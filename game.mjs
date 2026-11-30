@@ -40,3 +40,4 @@ function setActions(actions) {
   container.innerHTML = next;
   if (focused || document.activeElement === get('status')) (container.querySelector('.primary') || get('status')).focus();
 }
+function render() {
